@@ -121,9 +121,10 @@
   }
 
   function setVersion(version) {
-    var el = document.getElementById("download-version");
-    if (!el) return;
-    el.textContent = stripV(version);
+    var text = stripV(version);
+    if (!text) return;
+    var spans = document.querySelectorAll(".windows-version");
+    for (var i = 0; i < spans.length; i++) spans[i].textContent = text;
   }
 
   function setHref(url) {
