@@ -160,3 +160,9 @@ h1, h2, h3, p, li, a {
   outline: 2px solid var(--cyan);
   outline-offset: 4px;
 }
+
+.linux-version-note {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}

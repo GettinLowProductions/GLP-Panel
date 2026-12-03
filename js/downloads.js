@@ -2,6 +2,8 @@
   "use strict";
 
   var RELEASE_REPOS = ["CarterCanDo/GLP-Server-Panel-Releases", "GettinLowProductions/GLP-Panel"];
+  // Change this one line at each Linux release (tag is "linux-v" + this version).
+  var LINUX_VERSION = "1.0.7";
   var INSTALLER = "GLP-Server-Panel-Setup.exe";
   var CACHE_KEY = "glpPanelDownloadCache";
   var CACHE_MS = 10 * 60 * 1000;
@@ -107,6 +109,15 @@
       else num.textContent = text;
     }
     requestAnimationFrame(step);
+  }
+
+  function setLinux() {
+    var spans = document.querySelectorAll(".linux-version");
+    for (var i = 0; i < spans.length; i++) spans[i].textContent = LINUX_VERSION;
+    var btns = document.querySelectorAll("#download-btn-linux, #download-btn-cta-linux");
+    for (var k = 0; k < btns.length; k++) {
+      btns[k].href = "https://github.com/" + RELEASE_REPOS[0] + "/releases/tag/linux-v" + LINUX_VERSION;
+    }
   }
 
   function setVersion(version) {
@@ -281,6 +292,7 @@
   }
 
   if (document.getElementById("download-count") || document.getElementById("download-btn")) {
+    setLinux();
     loadCounts();
   }
 })();
