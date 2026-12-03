@@ -110,18 +110,19 @@
         <div class="product-grid">
           <div class="card">
             <h3>Minecraft Java Edition.</h3>
-            <p>Want to build a modded Minecraft world? Set up Fabric with a click, browse mods directly through Modrinth and CurseForge, and let the panel help handle dependencies and file verification.</p>
+            <p>Want to build a modded Minecraft world? Set up Fabric with a click, browse mods directly through Modrinth, and through CurseForge with your own free CurseForge API key, and let the panel help handle dependencies and file verification.</p>
             <p>Spend less time sorting through mod files and more time actually playing.</p>
           </div>
           <div class="card">
             <h3>DayZ &amp; Arma 3.</h3>
             <p>Running a modded survival or military server doesn't have to be a headache.</p>
             <p>Search the Steam Workshop right from the panel or paste in a Workshop link. GLP Server Panel helps download the required content, organize dependencies, manage signing keys, and handle mod load order.</p>
+            <p>DayZ and Arma 3 server files and Workshop mods download from Steam only with a Steam sign-in; for DayZ, the account must own the game. You sign in once, inside the panel, on the PC that hosts the server. Workshop search also needs your own Steam Web API key; pasting a link works without one.</p>
           </div>
           <div class="card">
             <h3>Other Steam games.</h3>
-            <p>Not seeing your game listed?</p>
-            <p>You can use a generic SteamCMD template or create your own JSON template to set up additional dedicated servers.</p>
+            <p>The panel comes with 29 game templates plus one generic template: Rust, Palworld, Valheim, ARK, Counter-Strike 2, Minecraft Bedrock and more.</p>
+            <p>Not seeing your game listed? You can use the generic SteamCMD template or create your own JSON template to set up additional dedicated servers.</p>
             <p>We're not trying to limit what you can host.</p>
           </div>
         </div>
@@ -136,7 +137,7 @@
           <p>GLP Server Panel gives you the tools to manage your servers without constantly digging through folders or switching between applications.</p>
           <ul>
             <li>Live console: See what's happening on your server and send commands directly.</li>
-            <li>Player management: View connected players, kick players, and send announcements through supported RCON systems.</li>
+            <li>Player management: View connected players, kick and ban for Minecraft Java and DayZ, and send commands through RCON for Minecraft Java, DayZ and Arma 3.</li>
             <li>Performance controls: Monitor resource usage and set CPU and memory limits for individual servers.</li>
             <li>Automatic restarts: Schedule restarts around your players instead of remembering to do them yourself.</li>
             <li>Crash detection: Know when something goes wrong, with optional Discord notifications.</li>
@@ -185,7 +186,7 @@
           <h2 id="help-title">Need a hand? We've got you.</h2>
           <p>Not everyone is a network engineer, and you shouldn't need to be one to host a game server.</p>
           <p>Our built-in Help &amp; FAQ section explains common setup problems, networking questions, and the things you should know before making changes.</p>
-          <p>Stuck on something? Ask Miles, the panel's built-in Ask Tech helper. He runs right on your PC and can walk you through setup and common problems in plain English, without ever leaving the panel.</p>
+          <p>Stuck on something? Ask Miles, the panel's built-in helper, in plain English. He answers from the panel's own help and records, and when something can be done right from the chat, like restarting a server or making a backup, he opens a short step in the conversation for you to check and approve, so nothing changes without your say-so. He runs on your PC as part of the panel.</p>
           <p>And if something isn't working the way it should, you can send a bug report directly from the panel.</p>
           <p>Tell us what happened, and the panel can include relevant diagnostic information to help us investigate. Sensitive information such as passwords, tokens, and network addresses is filtered locally before the report is sent.</p>
           <p>If the report can't be delivered, we'll tell you rather than leaving you wondering.</p>
@@ -211,8 +212,9 @@
           <p>We believe hosting your own game server should be accessible without committing to another monthly subscription.</p>
           <p>GLP Server Panel is free to download and use on your own Windows hardware.</p>
           <p>You decide what to host, who gets access, and how your servers are managed.</p>
-          <p>A quick note about licensing: GLP Server Panel is free to use, but it isn't open-source software. Redistribution, modification, rebranding, and resale are restricted by its license.</p>
+          <p>A quick note about licensing: GLP Server Panel is free to use, but it isn't open-source software. You may install it on all your own computers, pass the installer on unchanged, and use it to host servers for others, also for a paid community. You may not sell it, change it and pass it on, copy its source code, or use the GLP names and logos as your own. The full terms come with the installer and are linked from About in the panel.</p>
           <p>For your security, always download the panel from our official GitHub releases.</p>
+          <p>The panel contacts GitHub to check for updates and news, and loads its fonts from Google Fonts. It contacts DuckDNS, playit.gg, Steam, Mojang, Adoptium, Modrinth, CurseForge, Tenor or GLP's bug-report service only when you use those features.</p>
         </div>
       </div>
     </section>
